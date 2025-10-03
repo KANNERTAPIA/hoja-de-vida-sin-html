@@ -1,0 +1,165 @@
+body {
+    background-color: #081b29;
+    color: white;
+
+}
+
+
+
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 60px;
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    z-index: 1000;
+
+}
+
+.logo {
+    position: relative;
+    font-size: 25px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+
+}
+
+.logo::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: #081b29;
+    animation: showRight 1s ease forwards;
+    animation-delay: .4s;
+}
+
+
+.navbar a {
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 35px;
+    transition: .3s;
+}
+
+.navbar a:hover,
+.navbar a.activado {
+    color: cadetblue;
+
+}
+
+.Inicio {
+    position: relative;
+    height: 100vh;
+    background: url('imagenes/pato.jpg') no-repeat;
+    background-size: 300px;
+    background-position: 75%;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+
+
+.inicio-contenido {
+    max-width: 600px;
+}
+
+.inicio-contenido h1 {
+    position: relative;
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.inicio-contenido h1::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: #081b29;
+    animation: showRight 1s ease forwards;
+    animation-delay: 1s;
+}
+
+
+
+
+.inicio-contenido h3 {
+    position: relative;
+    font-size: 32px;
+    font-weight: 700;
+    color: aqua;
+}
+
+.inicio-contenido h3::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: #081b29;
+    animation: showRight 1s ease forwards;
+    animation-delay: 1.3s;
+}
+
+.inicio-contenido p {
+    position: relative;
+    font-size: 16px;
+
+}
+
+.inicio-contenido p::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: #081b29;
+    animation: showRight 1s ease forwards;
+    animation-delay: 1.6s;
+}
+
+
+input {
+    border-radius: 5px;
+    height: 35%;
+}
+
+input[type="email"]:valid {
+    border: #0f0 solid 1px;
+}
+
+
+@keyframes showRight {
+    100% {
+        width: 0;
+
+    }
+}
+
+.estudio {
+    color: aqua;
+
+}
+
+.refe {
+    color: aqua;
+}
